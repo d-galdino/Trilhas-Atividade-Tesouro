@@ -10,6 +10,7 @@ A atividade foi construída utilizando HTML, responsável pela estruturação e 
 
 ## Como acessar
 O projeto está publicado e pode ser acessado pelo link abaixo:
+
 [ Acessar Caça ao Tesouro ](https://d-galdino.github.io/Trilhas-Atividade-Tesouro/)
 
 ## Autor
